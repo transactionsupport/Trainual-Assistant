@@ -1,0 +1,664 @@
+S|1622480|Welcome to Team Minik Hello Week|curriculum|34 hrs 16 min|Hello Week invites agents to step inside Team Minik and experience our culture, systems, and support firsthand.
+T|survey|587641|Laptop and Headphone
+T|course|5244314|Welcome to Day 1!
+s|21304222|Purpose
+s|21304226|Goals
+s|21389558|The Logic Behind Your Goals
+s|21219874|Step Inside Team Minik: Hello Week Overview
+T|course|5266255|Team Minik Office Code: Respect the Space, Elevate the Vibe
+s|21304217|Team Minik Office Code: Respect the Space, Elevate the Vibe
+T|course|5266292|Day 1 - Systems and Scripts
+s|21304395|Let's pull up your tools
+s|21304715|Follow Up Boss
+s|22426915|Set Up your Temporary FUB Signature
+s|22465532|Follow Up Boss – Notification Settings
+s|21305899|Lead Profile Overview
+s|21802698|Follow Up Boss Smart List Explanation
+s|21305907|Our FUB Cheat Sheet
+s|21305612|Scripts Up!
+s|21610204|Step-by-Step Simulation: Log an Appointment in Follow Up Boss
+s|21610191|What to Do After Setting an Appointment
+s|22318195|Sayso
+s|22448051|Team Minik Bookmarks
+s|21305611|Systems ready!
+T|course|5516543|Day 1 - The Ultimate Buyer’s Guide by Team Minik
+s|22218096|The Ultimate Buyer’s Guide by Team Minik
+s|22218053|What are the key information to ask during a phone call or buyer consultation?
+T|course|5266755|Day 1 - Call Time!
+s|21310073|Role Play before Making an Actual Phone Call
+s|21306267|Your First Dial Session Starts Now
+s|21310078|Win the Conversation
+s|21310116|Finish Strong
+T|course|5266745|Day 1 - Buyer Agency
+s|21306242|Understanding Buyer Agency (Arizona)
+s|21386310|What Buyer Agency Is (Arizona)
+s|21386314|How to Present Buyer Agency to a Client
+s|21386308|Here's a video to explain further
+T|survey|587700|Day 1 - Quiz
+T|course|5266789|Day 1 - Wrap Up!
+s|21306369|Day 1 - Wrap Up!
+T|course|5266774|Hello Week Homework
+s|21306327|Hello Week Homework
+T|course|5268707|Welcome to Day 2!
+s|21312736|Welcome to Day 2!
+s|21312683|Your Sphere of Influence
+s|21798764|How to Add an Agent Sphere Lead in Our CRM
+s|21312734|How to contact your Sphere of Influence
+s|21312731|Buyer Broker Agreement to Show Property
+s|21312717|Buyer Broker Exclusive Employment Agreement
+s|21312648|5Ws Script Practice and Team Minik Lead Dials!
+T|survey|588028|Day 2 - Quiz
+T|course|5284835|Day 2 - Wrap Up and Homework!
+s|21379593|Quiz Explanation
+s|21372275|Virtual Buyer Strategy Session Part 1
+s|21372088|Day 2 - Wrap Up and Homework!
+T|course|5268771|Welcome to Day 3!
+s|21312800|Welcome to Day 3!
+s|21312818|Buyer Broker Advisory
+s|21312826|Script Up and Dial!
+s|22218104|How important is Follow up in Real Estate?
+s|21312830|Script Up and Dial Again!
+T|survey|588031|Day 3 - Quiz
+T|course|5268793|Day 3 - Wrap Up and Homework!
+s|21374792|Buyer Advisory Quiz Explanation
+s|21352887|Virtual Buyer Strategy Session Part 2
+s|21312930|Day 3 - Wrap Up and Homework!
+T|course|5268798|Welcome to Day 4!
+s|21312944|Welcome to Day 4!
+s|21384420|Why the Buyer’s Consultation Matters
+s|21384572|How to Conduct a Team Minik Buyer’s Consultation
+s|21385780|Live: Team Minik’s Buyer Consultation
+s|21384686|What You Have Been Taught
+s|21312977|Buyer's Presentation Practice
+s|21312980|Buyers Presentation Roleplay
+s|21312984|Script Up and Dial!
+T|survey|588033|Write Up Your Biography
+T|survey|588034|Day 4 - Quiz
+T|course|5268811|Day 4 - Wrap Up and Homework!
+s|21382383|Quiz Explanation
+s|21312998|Day 4 - Wrap Up and Homework!
+T|course|5268813|Welcome to Day 5!
+s|21313005|Welcome to Day 5!
+s|21313008|Morning Warm-Up: Practice Makes Perfect!
+s|21313011|Script Test and Live Buyers Presentation
+s|21313024|Script Up and Dial!
+T|survey|588039|Day 5 - Quiz
+T|course|5279369|Day 5 - Wrap Up and Homework!
+s|21352857|Wrap-Up & Reflection
+s|21352858|Homework Assignment
+S|1623255|Executive Assistant Onboarding – Michelle Minik | Realty of America|curriculum|3 hrs 46 min|
+T|course|5246232|How I Work
+s|21226102|Purpose
+s|21226177|1. My Role & Focus
+s|21226234|2. How I Communicate
+s|21226281|3. Decision-Making Style
+s|21226300|4. Time & Calendar
+s|21226315|5. My Working Style
+s|21226759|6. Feedback & Learning
+s|21231492|7. Documentation & Systems
+s|21231544|8. Initiative Is Everything
+s|21231568|9. What Success Looks Like
+s|21231578|Final Note
+T|course|5246233|How My Executive Assistant Works
+s|21226103|Purpose
+s|21231665|1. Role Philosophy
+s|21232192|2. Ownership Mindset
+s|21232360|3. Decision-Making Guidelines
+s|21232410|4. Communication Standards
+s|21232420|5. Calendar & Time Protection
+s|21232442|6. Content, Video & Recruiting Rhythm
+s|21232453|7. Systems & Documentation
+s|21232465|8. Proactivity & Initiative
+s|21232470|9. Feedback & Accountability
+s|21232476|10. What Success Looks Like
+s|21232484|Final Thought
+T|course|5247505|Authority & Decision Boundaries
+s|21232525|Authority & Decision Boundaries
+s|21232543|1. Decision Framework (Use This First)
+s|21232554|2. Areas of Full Authority (EA Decides)
+s|21232672|Calendar & Time Management
+s|21232662|Communication & Inbox
+s|21232691|Video, Content & Marketing Execution
+s|21232695|Follow Up Boss Video Campaigns
+s|21232699|Agent Attraction & Recruiting (Execution Level)
+s|21232709|Vendor Coordination
+s|21232715|3. Areas Requiring Recommendation + Approval
+s|21232726|4. Areas Reserved for Michelle
+s|21232728|5. Escalation Rules
+s|21232738|6. Financial Authority Limits
+s|21232743|7. Communication Expectations
+s|21232748|8. Review & Adjustment
+s|21232754|Final Statement
+T|course|5247590|What Success Looks Like in 90 Days
+s|21232773|What Success Looks Like in 90 Days
+s|21232778|Overall Outcome
+s|21232786|Time & Calendar Management
+s|21232831|Communication & Task Management
+s|21232841|Video & Content Consistency
+s|21232847|Follow Up Boss Video Campaigns
+s|21232850|Agent & Team Attraction – Realty of America
+s|21232855|Vendor-Supported Recruiting
+s|21232857|Systems, SOPs & Trainual
+s|21232860|Ownership & Proactivity
+s|21232862|Relationship & Trust
+s|21232866|Final Definition of Success
+T|course|5247621|30–60–90 Day Executive Assistant Roadmap
+s|21232870|30–60–90 Day Executive Assistant Roadmap
+s|21232875|DAYS 1–30: FOUNDATION & CLARITY
+s|21232878|Key Focus Areas
+s|21232881|Success by Day 30
+T|course|5248974|DAYS 31–60: EXECUTION & OWNERSHIP
+s|21238939|DAYS 31–60: EXECUTION & OWNERSHIP
+s|21238957|Success by Day 60
+T|course|5248982|DAYS 61–90: OPTIMIZATION & SCALE
+s|21238965|DAYS 61–90: OPTIMIZATION & SCALE
+s|21238967|Success by Day 90
+T|course|5248984|Guiding Principles Throughout
+s|21238968|Guiding Principles Throughout
+T|course|5248985|Final Note
+s|21238969|Final Note
+s|21239312|RULES THAT MAKE THIS WORK
+S|447408|Our Technology Stack|curriculum|3 hrs 19 min|All of our technology and how we use it to succeed.
+T|course|5257094|What You'll Learn
+s|21270925|What You'll Learn
+s|21270947|Overview of Your New Tools
+T|course|5257096|Google Workspace
+s|21270927|Google Workspace
+s|21255459|Chrome Browser
+s|21265712|Google Chrome Tips & Tricks
+s|21258839|Gmail
+s|21255454|Top 15 Gmail Tips and Tricks
+s|21258840|How to Create and Use Labels in Gmail
+s|21258861|How to Snooze Emails in Gmail
+s|21255456|Google Calendar
+s|21255458|Google Chat
+s|21262272|Google Chat Courses
+s|21257297|Google Space
+s|21258506|Chat Notifications and Threads
+T|survey|586420|Google Workspace Quiz
+T|course|2114481|Follow-Up Boss (FUB) CRM
+s|21267931|Before we start..
+s|21255237|What you'll learn..
+s|21268131|FUB Revamp Training
+s|21280324|Our Cheat Sheet
+T|survey|587181|FUB Revamp Training Quiz
+T|course|5253488|Shilo.ai (AI)
+s|21255246|Shilo.ai (AI)
+s|21269336|Best Practice: How Call Rating System Work
+s|21269318|Q: How does Shilo grade voicemails?
+s|21269343|Using the Role Play Feature for Call Review and Practice
+s|21269329|New Agent Training Class – Learn Shilo in 30 Minutes
+T|course|5253489|Commission Inc (CINC) / Website
+s|21255249|Commission Inc (CINC) / Website
+s|21269358|How to add a Lead Manually
+s|21278412|How to Add an Open House Lead in our CRM
+s|21278416|How to use CINC Open House App
+s|21269398|Edit or Create a Saved Search
+T|course|5278558|BombBomb – Review & Training
+s|21350083|BombBomb – Review & Training
+s|21350272|Using BombBomb in Emails
+S|163511|Trainual Basics for Contributors|curriculum|31 min|This training Subject will teach you what you need to know to start authoring content in your Trainual account.
+T|course|727718|Purpose & Targets
+T|course|727719|System Basics
+s|3731244|The 6 User Permissions
+s|3731245|Subjects, Topics, Steps
+s|3731246|Completing Steps
+s|3731248|Tests
+s|3731249|Search
+T|course|727720|Creating Content
+s|3731255|Editing a Subject
+s|3731257|Create Engaging Content
+s|3731258|Adding Content to Steps
+s|3731259|Topic Statuses
+T|course|727721|Recap & Next Steps
+T|survey|85131|Trainual Basics for Contributors Quiz
+S|159748|Trainual Basics for Managers|curriculum|54 min|This training Subject will teach you what you need to know to start authoring content in your Trainual account.
+T|course|712645|Purpose & Targets
+T|course|712646|System Basics
+s|3644450|The 6 User Permissions
+s|3644451|Subjects, Topics, Steps
+s|3644452|Completing Steps
+s|3644454|Tests
+s|3644455|Search
+T|course|712647|Creating Content
+s|3644461|Designing With Outline View
+s|3644462|Editing a Subject
+s|3644465|Adding Content to Steps
+s|3644467|Review Advanced Settings
+s|3644468|Publishing a Subject
+T|course|712648|Assigning Content & Managing Your Team
+s|3644472|Create Roles & Associate Subjects
+s|3644473|Introducing: Teams
+s|3644475|Create New Teams
+s|3644476|Managing your Team
+s|3644477|Invite Users & Assign Roles
+s|3644478|User Communication & Notifications
+s|3644479|Assigning Subjects without Roles
+T|course|712649|Recap & Next Steps
+T|survey|81380|Trainual Basics for Managers Quiz
+S|151777|Trainual Basics for Admins|curriculum|1 hr 2 min|This training Subject will teach you what you need to know to start getting your business out of your brain.
+T|course|675281|Purpose & Targets
+T|course|675282|System Basics
+s|3418061|Subjects, Topics, Steps
+s|3418062|Completing Steps
+s|3418065|The 6 User Permissions
+s|3418066|Search
+T|course|675283|Creating Content
+s|3418072|Designing With Outline View
+s|3418073|Editing a Subject
+s|3418078|Review Advanced Settings
+s|3418079|Publishing a Subject
+T|course|675284|Assigning Content
+s|3418083|Create Roles & Associate Subjects
+s|3418084|Create Teams
+s|3418085|Invite Users & Assign Roles
+s|3418087|Assigning Subjects without Roles
+T|course|675285|Recap & Next Steps
+s|3418090|5 Key Steps to a Successful Start
+s|3418097|Participate in a Kickoff Webinar
+T|survey|75689|Trainual Basics for Admins Quiz
+S|1629177|FUB Revamp Training|course|40 min|
+s|21286353|FUB Revamp Training (Realtor)
+s|21287708|How to get access with the Training
+S|1629446|FUB Revamp Training Quiz|survey|0 min|
+S|1630964|Full Skyslope and OTC Walkthrough|curriculum|22 min|
+T|course|5266295|System Overview
+s|21304397|System Overview
+s|21304670|TC Program Philosophy
+s|21304399|What is Okta?
+s|21304401|What is Skyslope?
+s|21521684|(Video) Full Skyslope and OTC Walkthrough
+T|course|5319971|OTC Overview - Property Tables
+s|21502476|Open to Close - Transaction Management
+s|21502312|OTC Overview - Property Tables
+S|1634319|Kickstart Your Team Minik Onboarding|curriculum|7 hrs 41 min|
+T|course|5275029|Hello Week Task Completed
+T|course|5274862|Welcome Aboard!
+s|21336554|Welcome Aboard!
+s|21352844|What to Expect
+s|21353045|Key, Office Building & Team Minik Office Tour
+s|21353053|Map to Our Office
+s|21353063|Introduce Yourself to the Team
+s|21353176|Headshot for Marketing Materials
+s|21353207|How to Manage Schedules and Calendar
+s|21353242|TO DO
+s|21353838|Please Leave a Five-Star Review!
+T|course|5576469|Team Minik Agent Performance Standards
+T|survey|595701|Help Us Celebrate YOU! – Contact Info Request
+T|course|5276364|Insight into your Real Estate Business
+T|course|5289064|ARMLS
+s|21389121|ARMLS - Update to Team Minik Email
+s|21389124|Start your ARMLS Training
+T|survey|589324|Code of Ethics Certificate and Insight into your Real Estate Business
+T|course|5279104|Team Minik Office Printer
+T|course|5274781|Your Guide to Team Minik Transaction
+s|21336200|Team Minik Contract Intake Form
+s|21336215|Important Requirements (Documents)
+s|21336218|Why This Matters?
+s|21389160|Skyslope + Skyslope Forms + DigiSign
+s|21848348|Learn More About Transactions
+s|22383805|Action Required: Schedule Your Transaction Systems Onboarding
+T|course|5564103|Fello
+s|22384934|Welcome to Fello
+s|22390385|Fello Lead Hand-off Training
+T|course|5278677|Follow-Up Boss (FUB) CRM
+s|21350359|Before we start..
+s|21350360|What you'll learn..
+s|21350361|FUB Revamp Additional Training
+s|21350362|Our Cheat Sheet
+s|21605163|Follow Up Boss Help Center – Required Learning
+s|21605234|Next Step: Communication – Follow Up Boss
+s|21605226|Important Automation You Must Know
+T|course|5350828|When to Trash or Archive a Lead
+s|21609918|When to Trash or Archive a Lead
+s|21609919|Why We Don’t Trash Most Leads
+s|21609921|When to Delete a Lead
+s|21609968|How to Trash a Lead
+T|course|5278679|Commission Inc (CINC) / Website
+s|21350368|Commission Inc (CINC) / Website
+s|21350369|How to add a Lead Manually
+s|21350370|How to Add an Open House Leads in Our CRM
+s|21350371|How and Why to Use the CINC Open House App
+s|21350372|Add or Edit Saved Searches
+s|21606289|HomePulse
+T|course|5278680|BombBomb – Review & Training
+s|21350373|BombBomb – Review & Training
+s|21350374|Using BombBomb in Emails
+s|22247928|Our BombBomb Credentials
+T|course|5349513|HomeSales Pond
+s|21605419|HomeSales Pond
+s|21605593|Smart List & Daily Prospecting Cadence
+T|course|5278688|Our Technology Stack
+s|21350443|Overview of Your New Tools
+T|course|5278676|Google Workspace
+s|21350347|Google Workspace
+s|21350349|Pin and Bookmarking a Tab
+s|21350350|Your Own Team Minik Gmail
+s|21350351|Top 15 Gmail Tips and Tricks
+s|21350352|How to Create and Use Labels in Gmail
+s|21350353|How to Snooze Emails in Gmail
+s|21350354|Google Calendar
+s|21481543|Enabling Desktop Notifications
+s|21481548|Enabling Mobile Notifications
+s|21481544|Subscribing to Team and Individual Calendars
+s|21481534|Google Calendar Tips and Trick
+s|21350355|Google Chat
+s|21350357|Google Space
+s|21350358|Chat Notifications and Threads
+T|survey|589244|Google Workspace Quiz
+T|survey|589245|FUB Revamp Training Quiz
+T|course|5289134|Team Minik Lead Engagement Standards
+T|course|5350766|Understanding Team Minik Labels or Tags
+s|21609672|Understanding Team Minik Tags or Labels
+s|21609796|How to Add Tags in Follow Up Boss
+s|21609725|Important Team Minik Tags/Labels
+T|course|5288993|How to Handle a Partial Lead from SellerPPC
+s|21388791|How to Handle a Partial Lead from SellerPPC
+s|21388832|How to Research a Partial Lead
+s|21388837|After Research: Your Outreach Mindset
+T|course|5349511|Team Minik Lead Routing
+s|21605411|Team Minik Lead Routing
+s|21605879|10-Minute Action Rule
+s|21609887|Understanding Lead Flow
+s|21605882|Best Practice
+T|course|5400166|Team Minik Sales Hotline
+s|21792696|Team Minik Sales Hotline
+s|21792697|Agent Commitment & Scheduling
+s|21792698|Call Routing & System Setup
+s|21792699|Team Communication & Rotation
+s|22390892|Adding Sales Hotline Contacts from Your Follow Up Boss Inbox
+T|survey|635458|Sales Hotline Schedule
+T|course|5400168|Handling Rental Inquiries & Vendor Calls
+T|survey|608458|Handling Rental Inquiries & Vendor Calls Quiz
+T|course|5279412|HomeBot - Understanding The Tools Your Clients are Receiving
+T|course|5279409|Welcome to Team Minik 101!
+T|course|5276642|Independent Contractor Status / Team Minik Role
+T|course|5276707|Setting Clear Expectations
+T|course|5278914|Daily Reviews and Prioritization
+T|course|5279401|The Vital Connection Between Professional Appearance and Brand Name for Your Success
+T|course|5278781|Open House - Practice and Procedures
+s|21389131|Why Open Houses Are a Top Lead Source
+s|21351059|How to Crush Your Open House by Michelle Minik
+s|21350777|Open House - Practice and Procedures
+s|21389141|Open House Materials & Tools
+s|21389508|How to Add an Open House Lead in our CRM
+s|21351068|Open House - In Action
+T|checklist|3410|Procure Your Open House Sign Stock from our Transaction Coordinator
+T|survey|589277|Open House Schedules
+T|course|5277512|How to Earn from Referrals
+T|course|5288985|Working with Out-of-State Agents: Coordinating Buy & Sell Success
+T|course|5278940|Success Wheel by Coach Mike Coke
+T|course|5279335|Getting Market-Ready: Inventory, Previews & Shadowing
+s|21352734|Know Team Minik's Inventory
+s|21389168|Preview 3 Active/Pending Listings
+s|21389173|Shadow Team Minik Agents
+T|survey|590752|Getting Market-Ready: Inventory, Previews & Shadowing Quiz
+T|course|5279414|Market Reports (Altos)
+T|course|5288981|Real-World Examples = Real-World Results! (Buyer)
+s|21388727|Buyer Strategy Session - 03/29/2025
+s|21388728|Explaining Disclosures
+T|course|5279418|Home Inspection Company
+T|course|5279354|Real-World Examples = Real-World Results! (Listing 1)
+s|21352787|Listing Presentations – Watch & Learn
+s|21353782|How to Guide Clients on Pre-Listing Home Improvements
+T|course|5279407|CMA Class
+T|course|5288982|Real-World Examples = Real-World Results! (Listing 2)
+s|21388731|Listing Presentations – Watch & Learn
+s|21388732|Listing Strategy Session - 04/10/2025
+T|course|5268768|Real-World Examples = Real-World Results! (Listing 3)
+s|21352886|Virtual Listing Strategy Session
+T|course|5279404|Settlement Statement
+T|course|5279416|Meet our Partner Vendors
+s|21352990|Meet our Partner, Title Company
+s|21353034|Meet our Preferred Partner Lender
+s|21353035|Meet our Preferred Partner Home Warranty Company
+T|course|5268831|Know Your Team: Who’s Who at Team Minik
+s|21352890|Meet Your Team
+s|21352900|Team Minik Contacts
+s|21353558|Mission and Core Values
+T|course|5279415|Follow our team on social media
+T|course|5350914|How to Set Your Business Apart
+s|21610074|How to Stand Out
+T|course|5279600|Let's Set Your Business Goals
+T|survey|589340|Your turn! Let's Set Your Goals
+T|course|5483552|Realty of America Brand Colors
+T|course|5279366|Your Very First Contract!
+T|survey|589330|30-Day Progress Result Check In
+T|course|5279573|30-Day Progress Result
+S|1636495|Map to Our Office|course|6 min|
+s|21351383|Goodyear’s historic Flite building
+S|1639568|Trainual|course|5 min|
+s|21375565|How to Use Trainual
+s|21375566|Completing Steps
+s|21375567|Search
+S|1653882|International Team Member Transaction Coordinator Onboarding|curriculum|36 min|
+T|course|5314366|Role Purpose – Transaction Coordinator Virtual Assistant
+s|21481306|Welcome Aboard!
+s|21481307|Introduction to Your Role
+s|21481308|The Purpose of This Position
+s|21481311|Why This Role Matters
+s|21481314|What Success Looks Like in This Role
+s|21481315|Core Responsibilities of the Role
+s|21481316|How You Will Succeed in This Role
+T|course|5314368|The Goal of Your Training
+s|21481319|Training Phases Overview
+s|21481321|Performance Expectations
+s|21481323|Important Mindset for Success
+T|survey|595693|What is the primary goal of your 90-day training period?
+T|course|5314369|Introduce Yourself to the Team
+T|course|5319590|Headshot for Marketing Materials
+T|survey|595700|Help Us Celebrate YOU! – Contact Info Request
+S|1653938|Google Workspace|course|2 hrs 6 min|
+s|21481518|Google Workspace
+s|21481519|Google Chrome Browser
+s|21481566|Purpose of Pinning and Bookmarking
+s|21481567|Pinning Tabs in Chrome
+s|21481568|Creating and Organizing Bookmarks
+s|21481569|Recommended Bookmark Structure for Real Estate Operations
+s|21481570|Best Practices for Pins and Bookmarks
+s|21481571|Syncing Bookmarks Across Devices
+s|21481572|Troubleshooting Common Issues
+s|21481597|Quick Setup Checklist
+s|21481520|Your Own Team Minik Gmail
+s|21481549|Why Labeling Matters in Gmail
+s|21481550|Creating Labels and Nested Labels
+s|21481551|Applying Labels to Emails and Conversations
+s|21481552|Using Filters to Auto-Apply Labels
+s|21481553|Recommended Label Taxonomy and Naming Conventions
+s|21481554|Labeling Best Practices
+s|21481555|Troubleshooting Label Issues
+s|21485628|Google Calendar
+s|21481525|Pinning Google Calendar in the Browser
+s|21481526|Enabling Desktop Notifications
+s|21481547|Enabling Mobile Notifications
+s|21481527|Subscribing to Team and Individual Calendars
+s|21481529|Verification Checklist
+s|21485793|Google Chat
+s|21486146|Google Chat Course Introduction
+s|21486321|Google Space
+s|21486324|Chat Notifications and Threads
+S|1654626|Filling out a listing agreement in Skyslope|course|2 min|
+S|1654751|Team Minik Origin of Story|course|19 min|
+s|21490381|Our Vision & Mission
+s|21490402|Our Culture
+s|21523992|THE BIG WHY
+s|21523998|CORE VALUES
+s|21524009|COMPANY FOUNDATION
+s|21524065|OWNER MISSION STATEMENT
+s|21524066|TEAM MISSION STATEMENT
+S|1658617|ADRE Buyer Forms|curriculum|7 hrs 49 min|
+T|course|5325360|Purpose
+T|course|5324703|Buyer Agency
+s|21517316|Understanding Buyer Agency (Arizona)
+s|21517317|What Buyer Agency Is (Arizona)
+s|21517318|How to Present Buyer Agency to a Client
+s|21517319|Here's a video to explain further
+T|course|5325220|Buyer Broker Advisory
+T|course|5324945|Buyer Broker Agreement to Show Property
+T|course|5324949|Buyer Broker Exclusive Employment Agreement
+T|course|5325274|Kick Off: Team Minik’s Buyer Consultation
+s|21520508|Why the Buyer’s Consultation Matters
+s|21520509|Buyer Consultation Team Minik Materials - Your reference
+s|21520510|How to Conduct a Team Minik Buyer’s Consultation
+s|21520511|Live: Team Minik’s Buyer Consultation
+s|21520512|What You Have Been Taught
+S|1658754|Listing Agreement Explanation to a Client|video|4 min|
+S|1658786|Team Minik Additional Tools for International Team Member|curriculum|1 hr 27 min|
+T|course|5489732|Time Doctor Setup & Daily Use
+s|22116301|Getting Started With Time Doctor
+s|22116313|Accepting Your Time Doctor Invitation
+s|22116340|Installing the Time Doctor Desktop App
+s|22116362|Understanding the Time Doctor Desktop App
+s|22116372|Starting Your Workday
+s|22116379|Using Time Doctor During the Workday
+s|22117341|Need to Request Time Adjustment?
+T|course|5324563|Grasshopper (International Team Member Phone System)
+s|21516744|Overview and Purpose
+s|21516745|How to Log In for the First Time
+s|21516746|Settings Tab - IMPORTANT
+s|21516748|Desktop App Overview
+s|21516749|Call Handling Features
+s|21521501|Team Minik Phone Numbers
+s|21521507|Additional Instructions for International Team
+s|21521509|Team Minik Contact List
+T|course|5325240|Team Minik Password Manager: LastPass
+s|21521158|Why We Use LastPass
+s|21521162|Step 1: Accept Your LastPass Invitation
+s|21521175|Step 2: Access LastPass via Web (Recommended)
+s|21521180|Step 3: Access Team Credentials
+T|course|5508581|Team Minik Google Meet Background
+T|survey|597425|Are Your Additional Tools Successfully Set Up?
+S|1658880|Our Referral Sources|curriculum|24 min|
+T|course|5325643|Managing Referral Leads & Responsibilities
+s|21521857|What Are Referral Sources?
+s|21521869|Team Minik Referral Partners
+s|21521871|CRM Manager Responsibilities
+s|21521872|Transaction Coordinator Responsibilities
+s|21521874|Important Reminders
+T|survey|597429|Knowledge Check: Referral Management
+S|1680605|Training Feedback & Suggestions|survey|0 min|Share feedback and suggestions to improve Team Minik training.
+S|1680794|International Team Weekly Task Recap — Email Template|course|14 min|
+S|1690286|Review ROA Compensation, Revenue Share, & Equity Overview|curriculum|14 min|
+T|course|5388238|Review ROA Compensation, Revenue Share, & Equity Overview
+s|22218538|Realty of America ICA
+s|22218546|Realty of America Policies and Procedures
+T|survey|606796|Cap Option Enrollment ($7K or $14K Cap)
+S|1696299|Handling Rental Inquiries & Vendor Calls|curriculum|11 min|
+T|course|5349490|Handling Rental Inquiries & Vendor Calls
+s|21605805|Handling Rental Inquiries
+s|21792770|Handling Vendor Calls
+T|survey|608459|Handling Rental Inquiries & Vendor Calls Quiz
+S|1698486|3-Day Protocol|curriculum|9 min|
+T|course|5404372|Why This Protocol Exists
+s|21807739|Why This Protocol Exists
+s|21807900|Day 1 — First Contact
+s|21808343|Days 2 & 3 — Morning Follow-Up Cadence
+s|21809680|How to locate your leads in Follow Up Boss
+T|course|5404889|Email-Only & Email-First Leads
+T|course|5404904|Stage Management
+T|survey|609263|Knowledge Check
+S|1724245|Team Minik Preferred Vendor Guide|course|1 min|
+S|1743663|Team Minik VPN Setup: Surfshark|course|13 min|
+s|21521034|Why We Use Surfshark
+s|21521045|Step 1: Accept Your Team Invitation
+s|21521117|Step 2: Install Surfshark (Chrome Extension)
+s|21521125|Step 3: Connect to Phoenix, US
+S|1743853|Please Complete Your Gusto Payroll Onboarding|course|5 min|
+s|22117705|Please Complete Your Gusto Payroll Onboarding
+s|22117734|Payment Set-up Instructions
+S|1754683|Realty of America Onboarding (Start Here)|course|28 min|
+s|22174586|Submit Your ROA Application
+s|22174589|Review and Sign Your ICA
+s|22174728|Set Up Your ROA Email
+s|22174729|Watch for These Five Emails
+s|21337261|Add Your Employer at ADRE
+s|22174731|What Happens Next
+s|21353278|Activate Okta — Within 48 Hours
+s|22174733|Download the ROA+ App
+s|21353346|Get to Know Your Designated Broker!
+s|22378300|Action Required: Know Your Policies and Procedures!
+s|22378305|Important Reminder - Set Up your Payment Information
+s|21353358|One-On-One Tech Support Session
+S|1754684|MEMBERSHIP REQUIREMENTS|course|11 min|
+s|21388889|MEMBERSHIPS REQUIRED - Associations joined - NAR (National), AAR (State) and Selected LOCAL Association (WeServ or Phoenix)
+s|21389119|MEMBERSHIP REQUIRED - Code of Ethics - Complete and obtain certificate of REALTOR
+s|21389120|MEMBERSHIPS REQUIRED - ARMLS Supra and AlignedShowing - eKey established.
+S|1754779|Trainual (Agent Guide)|course|12 min|
+s|21271438|How to Use Trainual
+s|21271642|Completing Steps
+S|1784939|Team Minik Independent Contractor Agreement (Sign Needed)|course|2 min|
+S|1793326|Fello Hand Off Certification|course|4 min|
+s|22465352|Welcome to Fello
+s|22465353|Fello Lead Hand-off Training
+S|1808667|Team Minik Transactions|curriculum|8 hrs 29 min|
+T|course|5619359|Full Skyslope and OTC Walkthrough
+s|22575776|System Overview
+s|22575777|TC Program Philosophy
+s|22575778|What is Okta?
+s|22575779|What is Skyslope?
+s|22575780|(Video) Full Skyslope and OTC Walkthrough
+T|course|5619360|OTC Overview - Property Tables
+s|22575781|Open to Close - Transaction Management
+s|22575782|OTC Overview - Property Tables
+T|flowchart|17918|Buyer Agreement to Close of Escrow
+T|video|55821|Listing Agreement Explanation to a Client
+T|flowchart|17590|Listing Agreement to Close of Escrow
+T|course|5619393|Filling out a listing agreement in Skyslope
+T|course|5619399|Filling Out Listing Agreement (Michelle Minik Explained)
+T|course|5619400|ADRE Buyer Forms
+s|22575950|Buyer Broker Advisory
+s|22575947|What Buyer Agency Is (Arizona)
+s|22575977|How to Present Buyer Agency to a Client
+s|22575979|Buyer Agency Video Explanation
+s|22575952|Buyer Broker Agreement to Show Property
+s|22575953|Buyer Broker Exclusive Employment Agreement
+T|course|5619405|Kick Off: Team Minik’s Buyer Consultation
+s|22575914|Why the Buyer’s Consultation Matters
+s|22575915|Buyer Consultation Team Minik Materials - Your reference
+s|22575916|How to Conduct a Team Minik Buyer’s Consultation
+s|22575917|Live: Team Minik’s Buyer Consultation
+T|course|5619446|How Transaction Systems Onboarding is Conducted
+S|1812097|Team Minik 101 – Buyers|curriculum|6 min|
+T|course|5626736|Buyers
+S|1812104|Team Minik 101 – Sellers|curriculum|8 min|
+T|course|5626745|Sellers
+S|1812105|Team Minik 101 – Open House|curriculum|12 min|
+T|course|5626750|Open House
+S|1812106|Team Minik 101 – Marketing|curriculum|15 min|
+T|course|5626753|Marketing Inventory Log
+T|course|5626754|Hashtags
+T|course|5626755|Logos
+T|course|5626756|Marketing Guide
+T|course|5626757|QR Code Riders
+T|course|5626758|REALTOR® vs iBuyer
+T|course|5626759|Posts, Signs, Riders & Photography
+T|course|5626760|Seller Partial, Cancelled & Expired Mailers
+T|course|5626761|Videos
+S|1812109|Team Minik 101 – Resources|curriculum|1 hr 3 min|
+T|course|5626796|Approved Condo List
+T|course|5626797|ChatGPT Prompts for Real Estate
+T|course|5626798|Google FAQs
+T|course|5626799|Team Minik Guides & FAQs
+T|course|5626800|Team Minik Investors
+T|course|5626801|KCM Materials and Guides
+T|course|5626802|Office Printer Set-Up
+T|course|5626803|Platform Links
+T|course|5626804|Probate & Divorce Campaign
+T|course|5626805|Scripts
+T|course|5626806|West Valley Cities
+T|course|5626807|Vendors & Partners
+S|1812125|Team Minik 101 – Training|curriculum|1 hr 10 min|Training materials migrated from the Team Minik 101 site.
+T|course|5626813|Aligned Showings
+T|course|5626815|ARMLS (Flexmls)
+T|course|5626816|BombBomb
+T|course|5626817|CMA
+T|course|5626818|Grasshopper
+T|course|5626819|Homebot
+T|course|5626820|Listings & Offers
+T|course|5626821|Maricopa County Market Reports (Altos)
+T|course|5626822|Social Media Class
+T|course|5626823|Team Minik Contacts
+T|course|5626825|CINC
+T|course|5626827|Google
+T|course|5626828|Recorded Trainings
+T|course|5626829|Transactions

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team Minik Trainual Assistant</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f2240;--navy2:#1b3561;--gold:#c8a45a;--bg:#f5f3ee;--card:#fff;--ink:#1c2430;--mut:#667085;--line:#e4e0d6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"DM Sans",system-ui,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column}
+header{background:var(--navy);color:#fff;padding:22px 20px 26px}
+.wrap{max-width:860px;margin:0 auto;width:100%}
+.brand{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:32px;margin:6px 0 4px}
+header p{margin:0;color:#c9d3e3;font-size:15px}
+main{flex:1;padding:20px}
+.chat{display:flex;flex-direction:column;gap:14px;margin-bottom:16px}
+.msg{max-width:100%;line-height:1.45}
+.bot{background:var(--card);border:1px solid var(--line);border-radius:4px 16px 16px 16px;padding:14px 16px}
+.me{align-self:flex-end;background:var(--navy2);color:#fff;border-radius:16px 4px 16px 16px;padding:10px 14px;max-width:80%}
+.res{display:block;text-decoration:none;color:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin-top:8px;transition:.15s}
+.res:hover{border-color:var(--gold);background:#fffaf0}
+.res .t{font-weight:700;color:var(--navy)}
+.res .p{font-size:13px;color:var(--mut);margin-top:2px}
+.tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:99px;margin-right:6px;vertical-align:1px;background:#eef1f6;color:var(--navy2)}
+.tag.subject{background:var(--navy);color:#fff}.tag.quiz{background:#f3ead6;color:#7a5a1a}.tag.video,.tag.flowchart,.tag.checklist{background:#e6f2ec;color:#1d6b46}
+.more{margin-top:10px;background:none;border:0;color:var(--navy2);font-weight:700;cursor:pointer;padding:0;font:inherit;font-size:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--navy)}
+.chip:hover{border-color:var(--gold)}
+form{position:sticky;bottom:0;background:var(--bg);padding:10px 0 4px;display:flex;gap:8px}
+input{flex:1;font:inherit;font-size:16px;padding:13px 16px;border:1px solid #cfc9bb;border-radius:12px;background:#fff;outline:none}
+input:focus{border-color:var(--navy2);box-shadow:0 0 0 3px rgba(27,53,97,.12)}
+button.go{font:inherit;font-weight:700;background:var(--navy);color:#fff;border:0;border-radius:12px;padding:0 20px;cursor:pointer}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-top:8px}
+summary{cursor:pointer;padding:11px 14px;font-weight:700;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary small{color:var(--mut);font-weight:400;white-space:nowrap}
+details ul{margin:0;padding:0 14px 12px 30px}
+details li{margin:4px 0;font-size:14px}
+details a{color:var(--navy2)}
+h2{font-family:"DM Serif Display",serif;font-weight:400;font-size:22px;margin:34px 0 6px}
+.note{font-size:13px;color:var(--mut)}
+footer{text-align:center;font-size:12px;color:var(--mut);padding:18px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand">Team Minik · Realty of America</div>
+  <h1>Trainual Assistant</h1>
+  <p>Ask where to find any training, process or resource. I'll point you straight to it in Trainual.</p>
+</div></header>
+<main><div class="wrap">
+  <div class="chat" id="chat"></div>
+  <form id="f" autocomplete="off">
+    <input id="q" placeholder="e.g. How do I add an open house lead in FUB?" aria-label="Ask a question">
+    <button class="go" type="submit">Ask</button>
+  </form>
+  <p class="note">Links open in Trainual, so you'll need to be logged in to your Team Minik Trainual account.</p>
+  <h2>Browse everything</h2>
+  <div id="browse"></div>
+</div></main>
+<footer>Index of published Trainual content · last updated <span id="upd"></span></footer>
+<script>
+const UPDATED="December 17, 2026";
+const STOP=new Set("a an the to of in on for and or is are do does how i my me we our you your can what where when which who why with about find get show need want there it this that be by from at as any some help please".split(" "));
+const SYN={fub:["follow","boss"],crm:["follow","boss","fub"],followupboss:["follow","boss"],mls:["armls","flexmls"],flex:["flexmls","armls"],otc:["open","close"],tc:["transaction","coordinator"],ica:["contractor","agreement"],ea:["executive","assistant"],cinc:["commission","inc"],skyslope:["skyslope"],okta:["okta"],vpn:["surfshark"],password:["lastpass"],passwords:["lastpass"],phone:["grasshopper","hotline"],payroll:["gusto"],pay:["gusto","payment","compensation"],commission:["compensation","cap"],roa:["realty","america"],oh:["open","house"],openhouse:["open","house"],contract:["agreement","contract"],listing:["listing","listings"],buyer:["buyer","buyers"],seller:["seller","sellers"],email:["gmail"],calendar:["calendar"],video:["video","bombbomb"],quiz:["quiz"],lead:["lead","leads"],leads:["lead","leads"],logo:["logos","brand"],brand:["brand","logos"],market:["market","altos"],onboarding:["onboarding","welcome","start"],new:["onboarding","welcome","hello"],day1:["day","1"],printer:["printer"],vendor:["vendor","vendors","partner"],lender:["lender"],title:["title"],inspection:["inspection"],script:["scripts","script"],scripts:["scripts","script"],ai:["shilo","chatgpt"],referral:["referral","referrals"],expired:["expired","cancelled"],social:["social","media","hashtags"]};
+const norm=s=>s.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g,"").replace(/[’']/g,"").replace(/[^a-z0-9$]+/g," ").trim();
+const stem=w=>w.length>4?w.replace(/(ings|ing|es|s)$/,""):w;
+var DATA=[];
+function terms(q){
+  const raw=norm(q).split(" ").filter(w=>w&&!STOP.has(w));
+  const out=new Map();
+  raw.forEach(w=>{out.set(stem(w),1);(SYN[w]||[]).forEach(s=>{if(!out.has(stem(s)))out.set(stem(s),.7)})});
+  return {list:[...out],phrase:norm(q)};
+}
+function score(r,T){
+  let s=0,hit=0;
+  for(const [w,wt] of T.list){
+    let m=0;
+    if(r._t.includes(" "+w))m=3;else if(r._p.includes(" "+w))m=1.2;else if(r._d.includes(" "+w))m=.8;
+    if(m){hit++;s+=m*wt}
+  }
+  if(!hit)return 0;
+  s*=hit/T.list.length;
+  if(T.phrase.length>3&&r._t.includes(T.phrase))s+=4;
+  s*={subject:1.25,topic:1.1,step:1,quiz:.6}[r.k]||1;
+  return s;
+}
+function search(q){
+  const T=terms(q);if(!T.list.length)return[];
+  const seen=new Set();
+  return DATA.map(r=>({r,s:score(r,T)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s)
+    .filter(x=>{const key=x.r.t.toLowerCase()+"|"+x.r.p.split(" › ")[0];if(seen.has(key))return false;seen.add(key);return true})
+    .map(x=>x.r);
+}
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const chat=document.getElementById("chat");
+function add(html,cls){const d=document.createElement("div");d.className="msg "+cls;d.innerHTML=html;chat.appendChild(d);d.scrollIntoView({behavior:"smooth",block:"end"});return d}
+function card(r){const label={subject:"Subject",topic:"Topic",step:"Step",quiz:"Quiz",video:"Video",flowchart:"Flowchart",checklist:"Checklist"}[r.k]||r.k;
+  return `<a class="res" href="${r.u}" target="_blank" rel="noopener"><div class="t"><span class="tag ${r.k}">${label}</span>${esc(r.t)}</div>${r.p?`<div class="p">in ${esc(r.p)}</div>`:(r.d?`<div class="p">${esc(r.d)}</div>`:"")}${r.m&&r.k==="subject"?`<div class="p">${esc(r.m)} read</div>`:""}</a>`}
+function answer(q){
+  add(esc(q),"me");
+  const res=search(q);
+  if(!res.length){add(`I couldn't find anything in Trainual matching <b>${esc(q)}</b>. Try a different word (for example the tool name like “Skyslope” or “Follow Up Boss”), browse the list below, or ask the marketing team.`,"bot");return}
+  const first=res.slice(0,6),rest=res.slice(6,20);
+  const d=add(`Here's what I found for <b>${esc(q)}</b>:${first.map(card).join("")}${rest.length?`<div class="extra" hidden>${rest.map(card).join("")}</div><button class="more">Show ${rest.length} more</button>`:""}`,"bot");
+  const b=d.querySelector(".more");if(b)b.onclick=()=>{d.querySelector(".extra").hidden=false;b.remove()};
+}
+document.getElementById("f").onsubmit=e=>{e.preventDefault();const i=document.getElementById("q");const q=i.value.trim();if(q){answer(q);i.value=""}};
+function browse(){
+  const groups=[];let g=null;
+  DATA.forEach(r=>{if(r.k==="subject"){g={s:r,items:[]};groups.push(g)}else if(g&&r.k!=="step")g.items.push(r)});
+  document.getElementById("browse").innerHTML=groups.sort((a,b)=>a.s.t.localeCompare(b.s.t)).map(g=>`<details><summary><span>${esc(g.s.t)}</span><small>${esc(g.s.m||"")}</small></summary><ul><li><a href="${g.s.u}" target="_blank" rel="noopener">Open subject</a></li>${g.items.map(i=>`<li><a href="${i.u}" target="_blank" rel="noopener">${esc(i.t)}</a>${i.k!=="topic"?` <span class="tag ${i.k}">${i.k}</span>`:""}</li>`).join("")}</ul></details>`).join("");
+}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  DATA=d.map(r=>Object.assign(r,{_t:" "+norm(r.t).split(" ").map(stem).join(" "),_p:" "+norm(r.p).split(" ").map(stem).join(" "),_d:" "+norm(r.d||"").split(" ").map(stem).join(" ")}));
+  document.getElementById("upd").textContent=UPDATED;
+  const subj=DATA.filter(r=>r.k==="subject").length;
+  add(`Hi! I can search all <b>${subj}</b> published Trainual subjects and ${DATA.length-subj} topics, steps and quizzes. What are you looking for?<div class="chips">${["Follow Up Boss","Open house","Skyslope","Buyer agency","Onboarding","Google Workspace","Lead routing","Marketing","Vendors","Scripts"].map(c=>`<button class="chip">${c}</button>`).join("")}</div>`,"bot");
+  chat.querySelectorAll(".chip").forEach(c=>c.onclick=()=>answer(c.textContent));
+  browse();
+});
+</script>
+</body>
+</html>
